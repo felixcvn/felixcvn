@@ -1,39 +1,64 @@
-# 👋 Hi, I'm Ega Felix Cavan
+<div align="center">
 
-Welcome to my GitHub profile!
+# Hi, I'm Ega Felix Cavan 👋
 
-I am a Web & Mobile Developer and UI/UX Enthusiast passionate about building software that solves real-world problems and makes a positive impact on people's daily lives.
+### Web & Mobile Developer · UI/UX Enthusiast
+
+Building thoughtful digital products that solve real-world problems and create meaningful everyday impact.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ega%20Felix-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/egafelix)
+[![Instagram](https://img.shields.io/badge/Instagram-@feliiixxc-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/feliiixxc)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:egafelix1@gmail.com)
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I am currently affiliated with the University of Jember (UNEJ). My technical experience spans across UI/UX design and frontend development, with a particular focus on building intuitive administrative dashboards and comprehensive management systems.
+I am a Web & Mobile Developer and UI/UX enthusiast affiliated with the **University of Jember (UNEJ)**.
 
-For me, software development is more than just writing code it is about creating utility. I am dedicated to bridging creative visual aesthetics with technical system requirements to deliver user-centric and highly optimized solutions that bring practical, everyday benefits to the community around me.
+I enjoy turning ideas and system requirements into intuitive, visually refined, and useful digital experiences. My work focuses on frontend development, interface design, and management systems—especially administrative dashboards that help people work more efficiently.
 
-## 👀 Interests
+For me, development is not only about writing code. It is about creating practical solutions that are accessible, user-centered, and valuable to the community.
 
-*   Frontend Web & Mobile Development (HTML5, CSS3, JavaScript (React))
-*   UI/UX Design & Prototyping (Figma)
-*   Graphic Design & Digital Image Manipulation (Adobe Photoshop)
-*   Software for Social Impact & Utility
-*   Administrative Dashboards & Information Systems
+## What I Do
 
-## 🌱 Currently Learning
+- Design clean, intuitive user interfaces and prototypes
+- Build responsive web and mobile experiences
+- Develop administrative dashboards and information systems
+- Combine visual design with practical technical requirements
+- Create software with real-world utility and social impact
 
-*   Backend API Integration & Routing (Laravel & Ngrok)
-*   System Architecture Setup 
-
-## 📊 GitHub Stats
+## Tech Stack
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=felixcvn&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felixcvn&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,figma,photoshop,laravel,git,github" alt="Tech stack" />
 </p>
 
-## 📫 How to reach me
+## Currently Learning
 
-*   **LinkedIn:** [linkedin.com/in/egafelix](https://linkedin.com/in/egafelix)
-*   **Instagram:** [@feliiixxc](https://instagram.com/feliiixxc)
-*   **Email:** egafelix1@gmail.com
+- Backend API integration and routing with Laravel
+- System architecture and scalable application structure
+- Connecting frontend experiences with reliable backend services
+
+## GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=felixcvn&show_icons=true&hide_border=true&theme=tokyonight" alt="Ega's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felixcvn&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+</p>
+
+## Let's Connect
+
+I am always open to connecting, collaborating, and discussing ideas around web development, mobile applications, UI/UX, and technology for positive impact.
+
+- LinkedIn: [linkedin.com/in/egafelix](https://linkedin.com/in/egafelix)
+- Instagram: [@feliiixxc](https://instagram.com/feliiixxc)
+- Email: [egafelix1@gmail.com](mailto:egafelix1@gmail.com)
+
+<div align="center">
+
+_“Design with purpose. Build with impact.”_
+
+</div>
