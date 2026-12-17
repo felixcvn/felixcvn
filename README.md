@@ -33,7 +33,7 @@ For me, development is not only about writing code. It is about creating practic
 ## Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,figma,photoshop,laravel,git,github" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,flutter,laravel,git,github" alt="Tech stack" />
 </p>
 
 ## Currently Learning
